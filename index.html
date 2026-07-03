@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Study Library | Your Perfect Study Destination</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container nav-wrapper">
+            <nav>
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-book-open-reader"></i>
+                    Aura Library
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#membership">Membership</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#contact" class="btn btn-primary" style="color: #fff; padding: 10px 20px;">Book Seat</a></li>
+                </ul>
+
+                <div style="display: flex; align-items: center;">
+                    <button class="dark-mode-toggle" id="theme-toggle">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-btn" style="margin-left: 15px;">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your Perfect Study Destination</h1>
+                <p>Study in a peaceful, fully air-conditioned, distraction-free environment designed for success in UPSC, SSC, JEE, NEET, and more.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Book Your Seat</a>
+                    <a href="#facilities" class="btn btn-outline">Explore Facilities</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container animate-on-scroll">
+        <div class="contact-wrap" style="align-items: center;">
+            <div>
+                <img src="https://images.unsplash.com/photo-1568667256549-094345857637?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Library Interior" style="box-shadow: var(--shadow-hover);">
+            </div>
+            <div>
+                <h4 class="section-subtitle">About Us</h4>
+                <h2 class="section-title">Designed for Focus & Success</h2>
+                <p style="margin-bottom: 20px; color: var(--text-light);">Aura Library offers a premium, peaceful, and secure environment for serious aspirants. We understand that your preparation requires intense focus, which is why we've built an infrastructure that removes all distractions.</p>
+                <ul style="color: var(--text-color); font-weight: 500; display: grid; gap: 10px;">
+                    <li><i class="fa-solid fa-check text-success" style="color: var(--success-color); margin-right: 10px;"></i> Completely Silent Zone</li>
+                    <li><i class="fa-solid fa-check text-success" style="color: var(--success-color); margin-right: 10px;"></i> Ergonomic Seating for long hours</li>
+                    <li><i class="fa-solid fa-check text-success" style="color: var(--success-color); margin-right: 10px;"></i> Safe & Secure for Girls and Boys</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" style="background: var(--bg-color);">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h4 class="section-subtitle">Premium Amenities</h4>
+                <h2 class="section-title">Everything You Need to Succeed</h2>
+            </div>
+
+            <div class="facilities-grid">
+                <!-- Facility Items -->
+                <div class="glass-card facility-card animate-on-scroll">
+                    <i class="fa-solid fa-wifi facility-icon"></i>
+                    <h3>High-Speed WiFi</h3>
+                    <p class="section-subtitle">Unlimited 5G connectivity for seamless online classes.</p>
+                </div>
+                <div class="glass-card facility-card animate-on-scroll">
+                    <i class="fa-solid fa-snowflake facility-icon"></i>
+                    <h3>Fully Air Conditioned</h3>
+                    <p class="section-subtitle">Perfect temperature maintained year-round.</p>
+                </div>
+                <div class="glass-card facility-card animate-on-scroll">
+                    <i class="fa-solid fa-chair facility-icon"></i>
+                    <h3>Ergonomic Chairs</h3>
+                    <p class="section-subtitle">Comfortable seating to prevent back pain during long sessions.</p>
+                </div>
+                <div class="glass-card facility-card animate-on-scroll">
+                    <i class="fa-solid fa-lock facility-icon"></i>
+                    <h3>Personal Lockers</h3>
+                    <p class="section-subtitle">Secure storage for your books and laptops.</p>
+                </div>
+                <div class="glass-card facility-card animate-on-scroll">
+                    <i class="fa-solid fa-mug-hot facility-icon"></i>
+                    <h3>Cafeteria Zone</h3>
+                    <p class="section-subtitle">Dedicated area for breaks, tea, and discussions.</p>
+                </div>
+                <div class="glass-card facility-card animate-on-scroll">
+                    <i class="fa-solid fa-plug facility-icon"></i>
+                    <h3>Charging Points</h3>
+                    <p class="section-subtitle">Individual power sockets at every desk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="container">
+        <div class="section-header animate-on-scroll">
+            <h4 class="section-subtitle">Affordable Pricing</h4>
+            <h2 class="section-title">Choose Your Plan</h2>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Plan 1 -->
+            <div class="glass-card pricing-card animate-on-scroll">
+                <h3>Basic Plan</h3>
+                <div class="price">₹799<span>/mo</span></div>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-circle-check"></i> 6 Hours Access (Morning/Evening)</li>
+                    <li><i class="fa-solid fa-circle-check"></i> High-Speed WiFi</li>
+                    <li><i class="fa-solid fa-circle-check"></i> AC Environment</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Charging Point</li>
+                    <li style="opacity: 0.5"><i class="fa-solid fa-circle-xmark" style="color: red;"></i> Personal Locker</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+            </div>
+
+            <!-- Plan 2 -->
+            <div class="glass-card pricing-card popular animate-on-scroll">
+                <div class="popular-badge">Most Popular</div>
+                <h3>Premium Plan</h3>
+                <div class="price">₹1299<span>/mo</span></div>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-circle-check"></i> 12 Hours Access</li>
+                    <li><i class="fa-solid fa-circle-check"></i> High-Speed WiFi</li>
+                    <li><i class="fa-solid fa-circle-check"></i> AC Environment</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Personal Locker</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Discussion Room Access</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="width: 100%;">Select Plan</a>
+            </div>
+
+            <!-- Plan 3 -->
+            <div class="glass-card pricing-card animate-on-scroll">
+                <h3>24×7 Plan</h3>
+                <div class="price">₹1899<span>/mo</span></div>
+                <ul class="pricing-features">
+                    <li><i class="fa-solid fa-circle-check"></i> 24/7 Unlimited Access</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Reserved Fixed Seat</li>
+                    <li><i class="fa-solid fa-circle-check"></i> High-Speed WiFi & AC</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Premium Locker</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Free Coffee/Tea (2x day)</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline" style="width: 100%;">Select Plan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item animate-on-scroll">
+                <h3 class="counter" data-target="500">0</h3>
+                <p>Happy Students</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3 class="counter" data-target="300">0</h3>
+                <p>Library Seats</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3>24×7</h3>
+                <p>Support & Access</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3><span class="counter" data-target="99">0</span>%</h3>
+                <p>Student Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="container">
+        <div class="section-header animate-on-scroll">
+            <h4 class="section-subtitle">Library Tour</h4>
+            <h2 class="section-title">Premium Infrastructure</h2>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Reading Hall">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Study Desks">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bookshelves">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <img src="https://images.unsplash.com/photo-1558002038-1055907df827?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Locker Area">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section style="background: var(--bg-color);">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h4 class="section-subtitle">Student Reviews</h4>
+                <h2 class="section-title">What Achievers Say</h2>
+            </div>
+
+            <div class="testimonials-grid animate-on-scroll">
+                <div class="glass-card testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"The absolute best library in the city. The pin-drop silence and comfortable chairs helped me study 10+ hours a day for my UPSC prep without fatigue."</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul">
+                        <div>
+                            <h4>Rahul Sharma</h4>
+                            <p class="section-subtitle" style="font-size: 0.9rem;">UPSC Aspirant</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"Very safe environment for girls. The WiFi is extremely fast, never had issues during live classes. The cafeteria is a great spot to relax."</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya">
+                        <div>
+                            <h4>Priya Singh</h4>
+                            <p class="section-subtitle" style="font-size: 0.9rem;">Banking Aspirant</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card testimonial-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p>"Premium infrastructure at a very reasonable price. The personal locker facility and charging points at every desk are highly convenient."</p>
+                    <div class="user-info">
+                        <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Amit">
+                        <div>
+                            <h4>Amit Verma</h4>
+                            <p class="section-subtitle" style="font-size: 0.9rem;">JEE Aspirant</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="container">
+        <div class="section-header animate-on-scroll">
+            <h4 class="section-subtitle">Got Questions?</h4>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-container animate-on-scroll">
+            <div class="faq-item">
+                <div class="faq-question">Is high-speed WiFi available? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes, we provide an unlimited high-speed 5G WiFi connection to all our members to ensure uninterrupted online classes and browsing.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Are lockers available for students? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes, personal secure lockers are available with our Premium and 24x7 membership plans to keep your books and belongings safe.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I visit the library before joining? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer">Absolutely! We encourage you to visit our library, check out the environment, seating, and facilities, and then decide.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Is it fully Air-Conditioned? <i class="fa-solid fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes, the entire reading hall and discussion rooms are fully air-conditioned to provide a comfortable study environment.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Enquiry Form -->
+    <section id="contact" style="background: var(--bg-color);">
+        <div class="container contact-wrap">
+            <div class="glass-card animate-on-scroll">
+                <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Reserve Your Seat</h3>
+                <form id="enquiry-form">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email Address">
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control" required>
+                            <option value="" disabled selected>Exam / Course Preparing For</option>
+                            <option>UPSC / State PCS</option>
+                            <option>SSC / Banking / Railway</option>
+                            <option>JEE / NEET</option>
+                            <option>CA / CS</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control" required>
+                            <option value="" disabled selected>Preferred Plan</option>
+                            <option>Basic Plan (6 Hours)</option>
+                            <option>Premium Plan (12 Hours)</option>
+                            <option>24x7 Unlimited Plan</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
+                </form>
+            </div>
+
+            <div class="animate-on-scroll">
+                <h4 class="section-subtitle">Get in Touch</h4>
+                <h2 class="section-title">Contact Information</h2>
+                <p style="margin-bottom: 30px; color: var(--text-light);">Have any doubts? Reach out to us or visit the library directly.</p>
+                
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Education Hub, Knowledge Street, City Center</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-envelope"></i> contact@auralibrary.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Open 24×7, 365 Days</li>
+                </ul>
+
+                <div style="margin-top: 30px; border-radius: var(--border-radius); overflow: hidden; height: 250px;">
+                    <!-- Embedded Google Map Placeholder (Using iframe) -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112001.38137356291!2d77.1265851893822!3d28.68114675549074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sDelhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h2 class="logo" style="color: #fff; margin-bottom: 20px;">
+                        <i class="fa-solid fa-book-open-reader"></i> Aura Library
+                    </h2>
+                    <p style="color: #cbd5e1;">A premium, distraction-free studying ecosystem built to empower aspirants to achieve their dreams.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 style="margin-bottom: 20px;">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 20px;">Facilities</h3>
+                    <ul class="footer-links">
+                        <li>High Speed WiFi</li>
+                        <li>Fully Air-Conditioned</li>
+                        <li>Ergonomic Chairs</li>
+                        <li>Personal Lockers</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 style="margin-bottom: 20px;">Working Hours</h3>
+                    <p style="color: #cbd5e1;"><strong>Monday - Sunday</strong></p>
+                    <p style="color: var(--accent-color); font-weight: bold; margin-bottom: 15px;">24 Hours Open</p>
+                    <p style="color: #cbd5e1;">Support Available:<br> 9:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aura Library. Designed with ❤️ for future achievers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/919876543210" target="_blank" class="floating-wa">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <div class="back-to-top" id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </div>
+<script src="app.js"></script>
+    
+</body>
+</html>
